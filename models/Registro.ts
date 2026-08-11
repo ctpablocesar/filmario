@@ -27,9 +27,9 @@ const RespuestaSchema = new Schema<IRespuesta>(
     mediaId: { type: Number, required: true },
     mediaType: { type: String, enum: ['movie', 'tv'], required: true },
     title: { type: String, required: true },
-    year: { type: String, required: true },
+    year: { type: String, default: '2020' },
     posterUrl: { type: String, default: null },
-    vote_average: { type: Number, required: true }
+    vote_average: { type: Number, default: 0 }
   },
   { _id: false }
 )
