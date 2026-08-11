@@ -42,7 +42,7 @@ export default function RootLayout({
       </head>
       <body className="font-sans antialiased">
         <QueryProvider>{children}</QueryProvider>
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+        <Analytics />
       </body>
     </html>
   )
